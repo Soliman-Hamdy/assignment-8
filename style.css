@@ -1,0 +1,275 @@
+body {
+    background-color: #FFFBEA;
+}
+
+.icon-text {
+    line-height: .5;
+}
+
+.fa-utensils {
+    background-color: #FF5800;
+    color: white;
+}
+
+.nav-img {
+    width: 40px;
+    border: 2px solid #FFB86A;
+}
+
+nav {
+    background-color: white;
+    border-bottom: 1px solid #f5e6df;
+}
+
+.nav-icon {
+    color: rgb(88, 86, 86);
+    transition: 100ms;
+}
+
+.nav-icon:hover {
+    color: #FF5800;
+}
+
+.img-box {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    overflow: hidden;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Forces image to crop gracefully instead of squeezing */
+    object-position: center;
+}
+
+.review {
+    background-color: white;
+    top: 30px;
+    left: 30px;
+}
+
+.review i {
+    color: rgb(255, 217, 0);
+}
+
+.time {
+    background-color: white;
+    bottom: 30px;
+    left: 50px;
+    width: 450px;
+}
+
+.fa-clock {
+    color: #FF5800;
+}
+
+.fa-fire-burner {
+    color: #FB2C36;
+}
+
+.fa-users {
+    color: #2B7FFF;
+}
+
+.hero {
+    background-color: white;
+    border: 1px solid #f8e0d3;
+}
+
+.badges .intermediate {
+    color: green;
+    background-color: #DCFCE7;
+    padding: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 15px;
+}
+
+.badges .italian {
+    color: rgb(62, 62, 212);
+    background-color: #DBEAFE;
+    padding: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 15px;
+}
+
+.main-icon {
+    color: #F54900;
+    background-color: #FFD6A7;
+    cursor: pointer;
+    width: 40px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.fa-triangle-exclamation {
+    color: red;
+}
+
+.warning-text {
+    line-height: .5;
+}
+
+.warning-text span {
+    color: red;
+    font-size: 14px;
+}
+
+.warning-box {
+    background-color: #FEF2F2;
+    padding: 20px;
+    border-left: 4px solid red;
+}
+
+.nav-tabs .nav-link {
+    color: rgb(83, 82, 82);
+}
+
+.nav-tabs .nav-link.active {
+    border-color: white white #F54900;
+    border-width: 2px;
+    color: #ff5733;
+}
+
+.nav-tabs .nav-link:hover {
+
+    border-color: transparent;
+    background-color: transparent;
+}
+
+.nav-link:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.right-side {
+    max-height: 620px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 15px;
+}
+
+.number {
+    color: white;
+    background-color: #FF6900;
+    padding: 7px;
+    border-radius: 50px;
+    margin-right: 7px;
+}
+
+.grams {
+    margin-top: 20px;
+}
+
+.nums {
+    background-color: #FFF9EC;
+    border-radius: 10px;
+}
+
+.tab-content {
+    max-height: 260px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.tab-pane {
+    max-height: 260px;
+    overflow-y: auto;
+}
+
+.instr-num {
+    color: white;
+    background-color: #FF6900;
+    padding: 15px;
+    border-radius: 15px;
+    margin-right: 15px;
+}
+
+.instructions {
+    margin-top: 20px;
+}
+
+.fa-fire {
+    background-color: #FFEDD4;
+    padding: 15px 20px;
+    border-radius: 10px;
+    color: #F65C19;
+}
+
+.fa-dumbbell {
+    color: #155DFC;
+    background-color: #DBEAFE;
+    padding: 15px 20px;
+    border-radius: 10px;
+
+}
+
+.layer {
+    background-color: #F9FAFB;
+    border-radius: 15px;
+}
+
+.fa-wheat-awn {
+    color: #D08700;
+    background-color: #FEF9C2;
+    padding: 15px 20px;
+    border-radius: 10px;
+}
+
+.fa-droplet {
+    color: #E7000B;
+    background-color: #FFE2E2;
+    padding: 15px 20px;
+    border-radius: 10px;
+}
+
+.fa-seedling {
+    color: #00A63E;
+    background-color: #DCFCE7;
+    padding: 15px 20px;
+    border-radius: 10px;
+
+}
+
+.fa-cube {
+    color: #E60076;
+    background-color: #FCE7F3;
+    padding: 15px 20px;
+    border-radius: 10px;
+
+}
+
+.check-box {
+    background-color: #FFFBEB;
+    padding: 20px 10px;
+    border-left: 4px solid #FFB900;
+}
+
+.fa-circle-check {
+    color: #E17100;
+}
+
+.custom-line {
+    border: 0;
+    height: 2px;
+    width: 720px;
+    background-color: gray;
+    margin: 20px auto;
+    border-radius: 2px;
+}
+
+.btn-try {
+    background-color: #ff3700;
+    transition: 200ms;
+}
+
+.btn-try:hover {
+    background-color: #EF3000;
+    transform: scale(1.1);
+}

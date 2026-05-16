@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="container mt-3 pb-2 d-flex justify-content-between">
+        <div class="d-flex justify-content-center align-items-center">
+          <span class="navbar-brand">
+            <i
+              class="fa-solid fa-utensils d-flex justify-content-center align-items-center w-100 h-100 rounded-circle p-3"
+            ></i>
+          </span>
+          <div class="icon-text">
+            <p class="fs-4 fw-bold">What's For Dinner</p>
+            <small class="text-muted">Your daily meal inspiration</small>
+          </div>
+        </div>
+        <div class="d-flex justify-content-center align-items-center gap-3">
+          <i class="fa-solid fa-bookmark fs-5 nav-icon"></i>
+          <i class="fa-solid fa-clock-rotate-left fs-5 nav-icon"></i>
+          <i class="fa-solid fa-gear fs-5 nav-icon"></i>
+          <img
+            src="./images/avatar-1.jpg"
+            alt="nav-img"
+            class="nav-img rounded-circle"
+          />
+        </div>
+      </div>
+    </nav>
+    <div class="container">
+      <div class="row mt-5 hero rounded-4">
+        <div class="col-lg-5 px-0">
+          <div class="img-box position-relative" id="imgSection"></div>
+        </div>
+        <div class="col-lg-7 px-0">
+          <div id="infoSection"></div>
+
+          <nav class="d-flex justify-content-around">
+            <div class="nav nav-tabs" id="nav-tab" role="tablist">
+              <button
+                class="nav-link active"
+                id="nav-home-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#nav-home"
+                type="button"
+                role="tab"
+                aria-controls="nav-home"
+                aria-selected="true"
+              >
+                <i class="fa-solid fa-list-check"></i> Ingredients
+              </button>
+              <button
+                class="nav-link"
+                id="nav-profile-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#nav-profile"
+                type="button"
+                role="tab"
+                aria-controls="nav-profile"
+                aria-selected="false"
+              >
+                <i class="fa-solid fa-book-open"></i> Instructions
+              </button>
+              <button
+                class="nav-link"
+                id="nav-contact-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#nav-contact"
+                type="button"
+                role="tab"
+                aria-controls="nav-contact"
+                aria-selected="false"
+              >
+                <i class="fa-solid fa-chart-pie"></i> Nutrition
+              </button>
+              <button
+                class="nav-link"
+                id="nav-contact-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#nav-chef"
+                type="button"
+                role="tab"
+                aria-controls="nav-contact"
+                aria-selected="false"
+              >
+                <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+              </button>
+            </div>
+          </nav>
+          <div class="tab-content ms-4 mt-5" id="nav-tabContent">
+            <div
+              class="tab-pane nums p-2 fade show active"
+              id="nav-home"
+              role="tabpanel"
+              aria-labelledby="nav-home-tab"
+              tabindex="0"
+            >
+              <div id="ingredientsList"></div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="nav-profile"
+              role="tabpanel"
+              aria-labelledby="nav-profile-tab"
+              tabindex="0"
+            >
+              <div id="instructionsList"></div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="nav-contact"
+              role="tabpanel"
+              aria-labelledby="nav-contact-tab"
+              tabindex="0"
+            >
+              <div id="nutritionSection"></div>
+            </div>
+
+            <div
+              class="tab-pane fade"
+              id="nav-chef"
+              role="tabpanel"
+              aria-labelledby="nav-contact-tab"
+              tabindex="0"
+            >
+              <div id="tipSection"></div>
+            </div>
+          </div>
+
+          <hr class="custom-line" />
+          <button
+            class="btn btn-try text-white ms-4"
+            onclick="generateRandomIndex()"
+          >
+            <i class="fa-solid fa-rotate"></i> Try Another Recipe
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
